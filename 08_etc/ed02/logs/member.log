@@ -1,0 +1,8 @@
+2026-11-04 15:40:49,205 [ERROR] member_app <module> : 36 - 계산 오류: 2
+2026-11-04 15:43:25,654 [ERROR] member_app <module> : 36 - 계산 중 예외 발생
+Traceback (most recent call last):
+  File "C:\AI_CAMP_20260921\01_PYTHON\WORKSPACE\08_etc\ed02\p08_console_file_excepton_run.py", line 33, in <module>
+    result = 10/0
+             ~~^~
+ZeroDivisionError: division by zero
+2026-11-04 15:44:49,148 [ERROR] member_app <module> : 36 - 계산 오류:division by zero
